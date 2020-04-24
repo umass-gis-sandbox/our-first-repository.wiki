@@ -5,3 +5,7 @@ Interactive way to learn git fundamentals. You should google what each exercise 
 Here is another one: https://www.atlassian.com/git 
 
 It explains the concepts very well.
+
+Library Carpentry: Introduction to Git – the ‘lite’ demo for GitHub, focused more on getting folks comfortable with the features of GitHub
+
+Software Carpentry: Version Control with Git – more focused on scientists and the collaborative features of GitHub, and a bit deeper of a dive
