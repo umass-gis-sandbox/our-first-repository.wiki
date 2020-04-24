@@ -8,7 +8,11 @@ Here is another one: https://www.atlassian.com/git
 
 It explains the concepts very well.
 
-GitHub Guides: [https://guides.github.com/](https://guides.github.com/)
+GitHub Guides: https://guides.github.com/
+
+Some that look particularly cool:
+* [Hello World](https://guides.github.com/activities/hello-world/)
+* [Getting Started with GitHub Pages](https://guides.github.com/features/pages/)
 
 
 Library Carpentry: Introduction to Git – the ‘lite’ demo for GitHub, focused more on getting folks comfortable with the features of GitHub
