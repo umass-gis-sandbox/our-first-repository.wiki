@@ -9,3 +9,5 @@ It explains the concepts very well.
 Library Carpentry: Introduction to Git – the ‘lite’ demo for GitHub, focused more on getting folks comfortable with the features of GitHub
 
 Software Carpentry: Version Control with Git – more focused on scientists and the collaborative features of GitHub, and a bit deeper of a dive
+
+You can try "How to use Git and Github" course on udacity (it's free). Here is the link : https://www.udacity.com/course/how-to-use-git-and-github--ud775
