@@ -1,25 +1,40 @@
 # Learning Resources
 
-## GitHub stuff
+## GitHub Stuff
 
-**GitHub Learning Lab**: https://lab.github.com/
+### GitHub Learning Lab
+https://lab.github.com/
 
-**Resources to Learn Git**: https://try.github.io/
+### Resources to Learn Git
+https://try.github.io/
+
 Interactive way to learn git fundamentals. You should google what each exercise is dealing with if you do not understand that completely.
 
-Here is another one: https://www.atlassian.com/git 
-
-It explains the concepts very well.
-
-GitHub Guides: https://guides.github.com/
+### GitHub Guides
+https://guides.github.com/
 
 Some that look particularly cool:
 * [Hello World](https://guides.github.com/activities/hello-world/)
 * [Getting Started with GitHub Pages](https://guides.github.com/features/pages/)
+* [Mastering Markdown](https://guides.github.com/features/mastering-markdown/)
+* [Documenting your projects on GitHub](https://guides.github.com/features/wikis/)
 
+## Other Stuff
 
-Library Carpentry: Introduction to Git – the ‘lite’ demo for GitHub, focused more on getting folks comfortable with the features of GitHub
+### Getting Git Right
+https://www.atlassian.com/git 
 
-Software Carpentry: Version Control with Git – more focused on scientists and the collaborative features of GitHub, and a bit deeper of a dive
+It explains the concepts very well.
 
-You can try "How to use Git and Github" course on udacity (it's free). Here is the link : https://www.udacity.com/course/how-to-use-git-and-github--ud775
+### Library Carpentry: Introduction to Git
+https://librarycarpentry.org/lc-git/
+
+The ‘lite’ demo for GitHub, focused more on getting folks comfortable with the features of GitHub.
+
+### Software Carpentry: Version Control with Git
+https://swcarpentry.github.io/git-novice/
+
+More focused on scientists and the collaborative features of GitHub, and a bit deeper of a dive.
+
+### Udacity: Version Control with Git
+https://www.udacity.com/course/version-control-with-git--ud123
