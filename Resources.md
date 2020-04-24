@@ -1,4 +1,8 @@
-# Resources
+# Learning Resources
+
+## GitHub stuff
+
+**Learning Lab**: https://lab.github.com/
 
 Try this one: https://try.github.io/levels/1/challenges/1
 
