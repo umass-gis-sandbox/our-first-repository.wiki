@@ -38,3 +38,8 @@ More focused on scientists and the collaborative features of GitHub, and a bit d
 
 ### Udacity: Version Control with Git
 https://www.udacity.com/course/version-control-with-git--ud123
+
+### O’Reilly Learning Platform
+https://learning.oreilly.com/home/
+
+Lots of resources for GitHub. Access is provided through UMass Amherst Libraries. When logging in from a campus machine, the link should auto-direct to the familiar NetID login screen. Otherwise, if you see the O'Reilly sign-in screen, type in your UMass email address and the button should read "Sign In With Single Sign On." This will take you to the NetID login screen.
