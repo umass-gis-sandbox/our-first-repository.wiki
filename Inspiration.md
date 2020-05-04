@@ -1,0 +1,3 @@
+List of GitHub-related pages to inspire and awe...
+
+RoboDonut's list of awesome spatial repositories: http://robodonut.github.io/awesome-spatial/
