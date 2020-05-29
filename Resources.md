@@ -21,6 +21,9 @@ Some that look particularly cool:
 
 ## Other Stuff
 
+### Git Zine
+https://wizardzines.com/zines/oh-shit-git/
+
 ### Getting Git Right
 https://www.atlassian.com/git 
 
